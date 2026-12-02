@@ -1,6 +1,6 @@
 # Browser-fallback image: sourcebolt built with -tags browser on top of headless Chrome.
 # Base pinned by tag and digest (stable channel); Dependabot (docker) bumps it.
-FROM chromedp/headless-shell:156.0.8078.17@sha256:e45d36d818636b955eb47cc1b40b91068be4aebc3490bcad239c1849f16eff1f
+FROM chromedp/headless-shell:159.0.8154.13@sha256:381353d3530ab9d579d2fe8b9c0f4519c995617f5a71daf6bb649e2d12005bd9
 ARG TARGETPLATFORM
 COPY $TARGETPLATFORM/sourcebolt /usr/local/bin/sourcebolt
 ENV NOTEBOOKLM_CONFIG_DIR=/config
